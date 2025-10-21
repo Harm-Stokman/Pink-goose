@@ -1,0 +1,824 @@
+*{
+    margin: 0px;
+}
+
+body {
+    background: #0A1117;
+}
+
+
+/*css voor de header van PinkGoose. de header is opgedeeld in 3 delen. het logo, de pagina links en de login button. */
+header { 
+    display:flex;   
+    background: #0A1117;
+    justify-content: space-around;
+    color: white;
+    width: 100%;
+    height: 40px;
+    padding-top: 30px;
+    margin-bottom: 8%;
+}
+
+/* dit zorgt voor de roze kleur in het gedeelte "Goose" van het logo*/
+.goose {
+    color: pink;
+}
+
+/* dit is voor het logo "Pink Goose" */
+header div {
+    font-size: 170%;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    display: flex;
+    width: 0.5%;
+    gap: 100%;
+}
+
+/* dit is voor het deel van de pagina links en hoe de links verdeeld worden over dit stuk */
+nav ul {
+    display: flex;
+    padding: 8px 10px;
+    list-style: none;
+    gap:25%;
+    width: 220px;
+}
+
+/* dit gaat over de pagina zelf */
+nav ul li {
+    font-size: 100%;
+    width: 10%;
+    font-family: "Montserrat", sans-serif;
+    margin-top: 4px;
+}
+
+ nav ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+/* de login button */
+header button {
+    background-color: rgb(58, 57, 68);
+    border-color: rgb(58, 57, 68);
+    border-radius: 10px;
+    color: white;
+    width:5%;
+    font-family: "Montserrat", sans-serif;
+    border-style:none;
+    height: 35px;
+    padding: 7px;
+}
+
+header button:hover {
+    background-color: rgb(47, 47, 47);
+    cursor:pointer;
+}
+
+/* dit is de eerste section onder de header. */
+.middle {
+    flex-direction: column;
+    height: 300px;
+    width: 421px;
+    background: #0A1117;
+    margin: auto;
+    text-align: center;
+}
+
+/* dit is de titel voor het gedeelte 'middle' */
+ .middle div {   
+    text-align: center;
+    color: white;
+    font-size: 360%;
+    font-family: "Lato", sans-serif;
+    font-weight:600;
+    font-style: normal;
+    padding: 2px;
+    margin-bottom: 20px;
+ }
+
+ /* dit is het stukje tekst onder 'easiestway' */
+ .info {
+    font-family: "Montserrat", sans-serif;
+    color: white;
+    font-size:107%;
+    text-decoration: none;
+ }
+
+ /* dit is de button voor de section 'easiestway' */
+ .get-started-button {
+    height: 45px;
+    width: 140px;
+    font-weight: bold;
+    margin-top: 50px;
+ }
+
+.purple-button {
+    background: #CEAAFF;
+    border-style: none;
+    border-radius: 15px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.purple-button:hover {
+    background: #9a80bf;
+    cursor: pointer;
+}
+
+ /* dit is voor de section projects */
+ .projects {
+    text-align: center;
+    width: 750px;
+    height: 525px;
+    margin:auto;
+    margin-top: 5%;
+ }
+
+
+.arrows {
+    margin-left: 50%;
+    margin-top:5%;
+    width: 10px;
+}
+
+ .arrow {
+  border: solid #F78787;
+  border-width: 0 3px 3px 0px;
+  display: inline-block;
+  padding: 5px;
+}
+
+.boven-arrow {
+    border-color: #f7878764 ;
+}
+
+
+.right {
+    transform: rotate(45deg);
+} 
+
+/* dit is de font die ik gebruik om titels voor sections te maken */
+ h2 {
+    font-family: "Lato", sans-serif;
+    color: white;
+    font-size: 220%;
+ }
+
+ /* dit is voor de bovenste rij van buttons die er in de section projects zijn. */
+ .button-top {
+    display: flex;
+    justify-self: center;
+    width: 560px;
+    height: 35px;
+    margin-top: 40px;
+    justify-content: space-between;
+ }
+
+ /* dit is voor de onderste rij van buttons die er in de section projects zijn. */
+ .button-bottom {
+    display: flex;
+    justify-self: center;
+    margin-top: 25px;
+    width: 320px;
+    height: 35px;
+    justify-content:space-between;
+ }
+
+ /* dit is voor de buttons in de section projects */
+ .projects button {
+    width: auto;
+    height: 35px;
+    font-family: "Montserrat", sans-serif;
+    background:rgb(58, 57, 68);
+    border-style: none;
+    border-radius: 60px;
+    padding-left: 15px;
+    padding-right: 15px ;
+ }
+
+ .projects button:hover {
+    background:rgb(39, 38, 46);
+    cursor: pointer;
+ }
+
+ .pink {
+    color: #FFB4D3;
+ }
+
+ .yellow {
+    color: #FFC24C;
+ }
+
+ .purple {
+color: #D387F7;
+ }
+
+ .cyan {
+color: #77E6FF;
+ }
+
+ .blue {
+  color:#23C9DE;
+ }
+
+ .light-pink {
+ color:#FF9E9E;
+ }
+
+ .more {
+    color: #707F8D;
+ }
+
+
+ /* dit is voor de image die aan de onderkant van de section projects staat. */
+.projects img {
+    border-radius: 20px;
+    margin-top: 25px;
+    width: 750px;
+}
+
+.pink-box {
+    background-color: #FFB4D3;
+    font-family: "Montserrat", sans-serif;
+    font-size: 90%; 
+    width: 300px;
+    height: 25px;
+    border-radius: 30px;
+    padding-top: 10px;
+    text-align: center;
+    justify-self: center;
+}
+
+.designed-for {
+    color: white;
+    text-align: center;
+    width: 750px;
+    height: 400px;
+    justify-self: center;
+    margin-top: 160px;
+    margin-bottom: 170px;
+}
+
+.topics-grey {
+    margin-top: 30px;
+}
+
+.topics-grey ul {
+    list-style: none;
+    padding: 0;
+}
+
+.topics-grey li {
+    color: #37424D;
+    font-size: 220%;
+    font-family: "lato", sans-serif;
+    margin-bottom: 10px;
+}
+
+.topics-grey li:hover {
+    color: #FFB4D3;
+    cursor:default;
+}
+
+.works-with {
+    text-align: center;
+    justify-self: center;
+    width: 700px;
+}
+
+.works-with-icons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    list-style: none;
+    padding:0;
+}
+
+.icon-block {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+}
+
+
+.icon-block div {
+   background: #121E28;
+   width: 100px;
+   height: 100px;
+   border-radius: 25px;
+   border-style:ridge;
+   border: 1px solid #2A3744;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.icon-block  span {
+    color: white;
+    list-style: none;
+    padding: 0;
+    width:100px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.works-with  img {
+    height: 100px;
+    width: 100px;
+}
+
+.help-at {
+   margin-top: 160px;
+   width: 100%; 
+   height:500px;
+   background: #0A1117;
+   text-align: center;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.help-content {
+    width: 800px;
+    height:400px;
+    background: #0A1117;
+}
+
+.pics {
+    margin-top: 30px;
+    display: flex;
+    justify-self: center;
+    gap: 20px;
+    width: 700px;
+    height: 100px;
+    background: #0A1117;
+    list-style: none;
+    padding: 0;
+}
+
+.pic {
+    background: black;
+    height: 130px;
+    width: 130px;
+    border-radius: 25px;
+}
+
+.pic img {
+    height: 130px;
+    width: 130px;
+    border-radius: 25px;
+}
+
+.works-with-topics {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 40px;
+    width: 530px;
+    background: #0A1117;
+    justify-self: center;
+    height: 175px;
+    text-align: left;
+}
+
+.help-text {
+    display: flex;
+    justify-content:space-between;
+    font-family: "lato", sans-serif;
+    font-size: 180%;
+    font-weight: 40px;
+    color: white;
+}
+
+.help-text img {
+    height: 30px;
+    width: 30px;
+}
+
+.help-text-bottom {
+    color: white;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.weekly-digest {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 800px;
+    height: 300px;
+}
+
+.input-background {
+    background: #2A3744;
+    border: 1px solid #726f6f;
+    border-radius: 20px;
+    justify-self: center;
+}
+
+.digest-grey {
+    color: grey;
+    font-family: "Montserrat", sans-serif;
+    font-size: 150%;
+    font-weight: 400;
+}
+
+.input-digest {
+    width: 300px;
+    height: 40px;
+}
+
+.input-color {
+    color: grey;
+    background: #121E28;
+    border: 1px solid #726f6f;
+    border-radius: 15px;
+    padding-left:  15px;
+    padding-right: 15px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+}
+
+
+.subscribe {
+    display: flex;
+    gap: 20px;
+}
+
+.subbutton {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    height: 42px;
+    width: 120px;
+}
+
+.press {
+    margin-top: 110px;
+    justify-self: center;
+    width: 800px;
+    height: auto;
+}
+
+.press-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.press-link {
+    color: grey;
+    margin-top: 27px;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bolder;
+}
+
+.press-boxes {
+    display: flex;
+    justify-content: space-between;
+}
+
+.decrypt-logo {
+    height: 30px;
+    width: 95px;
+}
+
+.blocks-logo {
+    height: 30px;
+    width: 130px;
+}
+
+.crunch-logo {
+    height: 20px;
+    width: 140px;
+}
+
+
+.press-boxes div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 230px;
+    height:260px;
+    border-radius: 20px;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+}
+
+.press-boxes div p {
+    font-family: "Montserrat", sans-serif;
+}
+
+
+
+.read {
+    text-decoration: none;
+    color: black;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bolder;
+    font-size: 80%;
+}
+
+
+.lichtblauw {
+    background: #77E6FF;
+}
+
+.pink2 {
+    background: #E2C1F9;
+}
+
+.yellow2 {
+    background: #DBE268;
+}
+
+.podcasts {
+    margin-top: 130px;
+    justify-self: center;
+    width: 800px;
+    height: auto;
+}
+
+.podcasts div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.podcast-boxes {
+    display: flex;
+    justify-content: space-between;
+}
+
+.podcast-box {
+    display: flex;
+    flex-direction: column;
+    width: 230px;
+    height:260px;
+    border-radius: 20px;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    padding-right: 8px;
+    padding-top: 10px;
+    background: #121E28;
+    border: 1px solid #2A3744;
+    /* #121E28 */
+}
+
+.podcast-box p {
+    color: white;
+    font-size: 100%;
+}
+
+.podcast-box img {
+    height: 50px;
+    width: 50px;
+}
+
+.empty {
+    opacity: 0;
+}
+
+.podcast-box div {
+    display:flex;
+    flex-direction: column;
+}
+
+.podcast-box div p {
+color: #E2E2E2;
+font-size: 95%;
+}
+
+.podcast-box a {
+    text-decoration: none;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bolder;
+    font-size: 80%;
+}
+
+.your-idea {
+    margin-top: 160px;
+    width: 800px;
+    height: 220px;
+    justify-self: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.your-idea-grey {
+    color: #5A6C7E;
+    font-size: 200%;
+    font-family: "lato", sans-serif;
+}
+
+.contact-button-box {
+    width: 800px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.contact-button-box button {
+    display: flex;
+    align-items: center;
+    height: 80px;
+    width: 250px;
+    padding-left: 20px;
+    border: none;
+    border-radius: 15px;
+}
+
+.contact-button-box button:hover {
+    cursor: pointer;
+}
+
+.contact-icon-box {
+    height: 50px;
+    width: 50px;
+    align-content: center;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.contact-yellow {
+    background: #FFC803;
+}
+
+
+.contact-purple {
+   background: #E2C1F9;
+}
+
+.little-yellow {
+    background: #d9ab06;
+}
+
+.little-purple {
+    background: #bea6d0;
+}
+
+.contact-buttontxt {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    font-family: "Montserrat", sans-serif;
+}
+
+.contact-buttontxt-top {
+    font-weight: bolder;
+    font-size: 130%;
+}
+
+.contact-buttontxt-bottom {
+    color: rgb(88, 87, 87);
+}
+
+
+/* Css voor de basis van de footer */
+footer {
+    position: absolute; bottom:1; 
+    margin-top: 150px;
+    height: 110px;
+    background: #121E28;
+    width: 100%;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-box {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 100px;
+    background: #121E28;
+    height: 100%;
+    width: 900px;
+}
+
+.footer-text ul {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+
+.legal {
+    color: #FFC803;
+}
+
+.footer-socials ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+
+.footer-socials img {
+    height: 45px;
+    width: 45px;
+}
+
+.our-heroes {
+    height: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 90px;
+}
+
+.heroes {
+    gap: 50px;
+    width: auto;
+    height: 400px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-box {
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-bottom: 16px;
+    padding-top: 10px;
+    height: 230px;
+    width: 250px;
+    background: #FFB4D3;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border-radius: 20px;
+}
+
+.hero-box img {
+    height: 130px;
+    width: 130px;
+    align-self: center;
+    border-radius: 30px;
+}
+
+.hero-box div {
+    display: flex;
+    flex-direction: column;
+}
+
+.first-line {
+    font-size: 110%;
+    font-weight: bolder;
+    font-family: "Montserrat", sans-serif;
+}
+
+.second-line {
+    font-size: 90%;
+    width:230px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.hero-box a {
+    align-self: flex-end;
+}
+
+form {
+    margin-top: 100px;
+    height: 600px;
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding-top: 30px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+
+.input-contact-standard {
+  width: 400px;
+   height: 40px;
+   color: white;
+}
+    
+.input-contact-message {
+    width: 400px;
+    height: 300px;
+    padding-top: 15px;
+    resize: none;
+    color: white;
+}
+
+select {
+    width: 435px;
+    height: 40px;   
+}
+
+.send-button {
+    font-weight: 600;
+    height: 50px;
+    width: 130px;
+    font-size: 105%;
+    align-self: flex-end;
+}
