@@ -200,6 +200,7 @@ h2 {
     cursor: pointer;
 }
 
+/* dit zijn verschillende kleuren die ik gebruik */
 .pink {
     color: #FFB4D3;
 }
@@ -335,6 +336,7 @@ h2 {
     background: #0A1117;
 }
 
+/* dit zijn de foto's van het team */
 .pics {
     margin-top: 30px;
     display: flex;
@@ -392,7 +394,7 @@ h2 {
     gap: 20px;
 }
 
-
+/* dit is een formulier waar je je E-mail adres kunt invullen */
 .weekly-digest {
     margin-top: 100px;
     display: flex;
@@ -446,6 +448,7 @@ h2 {
     width: 120px;
 }
 
+/* dit gaat over het gedeelte 'Press' en de logo's die gebruikt worden */
 .press {
     margin-top: 110px;
     justify-self: center;
@@ -525,6 +528,7 @@ h2 {
     background: #DBE268;
 }
 
+/* dit is voor het gedeelte 'Podcasts' */
 .podcasts {
     margin-top: 130px;
     justify-self: center;
@@ -570,6 +574,7 @@ h2 {
     width: 50px;
 }
 
+/* hier moest ik een lege plek krijgen, dus heb ik een image gewoon helemaal transparent gemaakt */
 .empty {
     opacity: 0;
 }
@@ -593,6 +598,7 @@ h2 {
     font-size: 80%;
 }
 
+/* hier staan meerdere vormen hoe je contact kunt opnemen met Pink Goose */
 .your-idea {
     margin-top: 160px;
     width: 800px;
@@ -726,6 +732,8 @@ footer {
     width: 45px;
 }
 
+
+/* dit gaat over een paar team leden op de pagina 'About' */
 .our-heroes {
     height: auto;
     display: flex;
@@ -784,6 +792,7 @@ h3 {
     align-self: flex-end;
 }
 
+/* de form die wordt gebruikt op de pagina 'Contact' */
 form {
     margin-top: 100px;
     height: 600px;
